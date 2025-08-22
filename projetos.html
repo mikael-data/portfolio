@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--BOOTSTRAP ICONS-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--FIM DO BOOTSTRAP ICONS-->
+    <link rel="stylesheet" href="css/style.css">
+    <script src="css/menu_teste.js" defer></script>
+    <title>Portfólio Mikael</title>
+</head>
+
+<body>
+    <header>
+        <div class="interface">
+            <div class="logo-meu-nome">
+                <i class="bi bi-file-person"></i>
+                <a href="">
+                    Mikael Sousa Silva
+                </a>
+            </div><!--logo-meu-nome-->
+
+            <nav class="menu-desktop">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="curriculo.html">Currículo</a></li>
+                    <li><a href="projetos.html">Projetos</a></li>
+                </ul>
+            </nav><!--menu-desktop-->
+
+            <div class="btn-abrir-menu" id="btn-menu">
+                <i class="bi bi-list"></i>
+            </div><!--btf-abrir-menu-->
+
+            <div class="menu-mobile" id="menu-mobile">
+                <div class="btn-fechar">
+                    <i class="bi bi-x-lg"></i>
+                </div><!--btn-fechar-->
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="curriculo.html">Currículo</a></li>
+                        <li><a href="projetos.html">Projetos</a></li>
+                    </ul>
+                </nav>
+            </div><!--menu-mobile-->
+            <div class="overlay-menu" id="overlay-menu"></div>
+
+
+        </div><!--interface-->
+    </header>
+    <main>
+        <section class="topo-projetos">
+            <div class="interface">
+                <h2>Projetos</h2>
+                <div class="flex">
+                    <div class="projetos-excel">
+                        <!------------------- Projeto 1 ------------------->
+                        <div class="projetos">
+                            <div class="descricao">
+                                <h3>Excel - Dashboard com imagens dinâmicas</h3>
+                                <p>Este dashboard foi desenvolvido para analisar as vendas de uma empresa, permitindo
+                                    visualizar os resultados ao longo do ano. Com a seleção do ano, ele exibe
+                                    automaticamente o total de vendas por mês, gráficos de vendas por quantidade e o
+                                    desempenho de cada vendedor. Um botão de seleção de mês permite identificar
+                                    rapidamente o melhor desempenho em cada período. Com imagens dinâmicas e gráficos
+                                    interativos, o dashboard oferece uma forma prática de analisar as vendas e apoiar a
+                                    tomada de decisões.</p>
+                            </div><!--descricao-->
+                            <div class="video">
+                                <iframe src="https://www.youtube.com/embed/d3gGdLTmqRY"
+                                    title="Dashboard com imagens dinâmicas" frameborder="0" allowfullscreen>
+                                </iframe>
+                            </div><!--video-->
+                        </div><!--projetos-->
+                        <!------------------- Projeto 2 ------------------->
+                        <div class="projetos">
+                            <div class="descricao">
+                                <h3>Excel - Dashboard de finanças pessoais</h3>
+                                <p>Este dashboard facilita o controle das finanças pessoais, mostrando os meses com
+                                    maiores despesas, a evolução das receitas e despesas, e o Top 5 de gastos. Com
+                                    botões para selecionar meses e anos, o usuário pode verificar seu progresso em meta
+                                    de investimento através do gráfico de velocímetro e visualizar a distribuição dos
+                                    gastos no gráfico de árvore.</p>
+                            </div><!--descricao-->
+                            <div class="video">
+                                <iframe src="https://www.youtube.com/embed/RBqP1K8vvvU"
+                                    title="Dashboard de finanças pessoais" frameborder="0" allowfullscreen>
+                                </iframe>
+                            </div><!--video-->
+                        </div><!--projetos-->
+
+                    </div><!--projetos-excel-->
+                    <!------------------- Projeto 4 ------------------->
+                    <div class="projetos-python">
+                        <div class="projetos">
+                            <div class="descricao">
+                                <h3>Python - Automação de Relatórios para Lojas</h3>
+                                <p>Automatizei o processo de geração e envio de relatórios diários e anuais (OnePage)
+                                    para 25 lojas de uma rede de roupas.
+                                    Utilizando Python, pandas e Outlook, o sistema calcula indicadores como faturamento,
+                                    ticket médio e diversidade de produtos,
+                                    compara com metas e envia por e-mail um resumo personalizado para cada gerente, com
+                                    planilha tratada em anexo.
+                                    Os indicadores são destacados com ícones coloridos automaticamente (verde para meta
+                                    atingida, vermelho para não atingida).
+                                    Também é enviado um e-mail exclusivo à diretoria com os rankings de melhor e pior
+                                    loja do dia e do ano.</p>
+                            </div><!--descricao-->
+                            <div class="video">
+                                <iframe src="https://www.youtube.com/embed/X6vwis6d1wU"
+                                    title="Automação de Relatórios para Lojas" frameborder="0" allowfullscreen>
+                                </iframe>
+                            </div><!--video-->
+                        </div><!--projetos-->
+                        <!------------------- Projeto 5 ------------------->
+                        <div class="projetos">
+                            <div class="descricao">
+                                <h3>Python - Geração Automática de Contratos</h3>
+                                <p>Desenvolvi um sistema em Python para automatizar a criação e envio de contratos ("fictícios")
+                                    personalizados.
+                                    Utilizando pandas, python-docx e docx2pdf, o sistema lê uma planilha com os dados
+                                    dos contratantes,
+                                    preenche automaticamente um modelo de contrato substituindo os campos variáveis, gera
+                                    versões em Word e PDF,
+                                    e organiza todos os arquivos de forma estruturada.
+                                    Com isso, eliminei o trabalho manual repetitivo e reduzi significativamente o tempo
+                                    de geração dos contratos.</p>
+                            </div><!--descricao-->
+                            <div class="video">
+                                <iframe src="https://www.youtube.com/embed/_UoPaIK50j4" title="Python - Geração Automática de Contratos"
+                                    frameborder="0" allowfullscreen>
+                                </iframe>
+                            </div><!--video-->
+                        </div><!--projetos-->
+                    </div><!--projetos-python-->
+                </div><!--flex-->
+            </div><!--interface-->
+        </section><!--topo-projetos-->
+
+    </main>
+
+    <footer>
+        <div class="interface">
+            <div class="line-footer borda">
+                <div class="flex">
+                    <div class="btn-social">
+                        <!-- BLOCO DO TELEFONE -->
+                        <i class="bi bi-whatsapp"></i>
+                        <a href="https://wa.me/5534993411931" target="_blank">(34) 99341-1931</a>
+                    </div><!--btn-social-->
+
+                    <!-- BLOCO DO E-MAIL -->
+                    <div class="btn-social">
+                        <i class="bi bi-envelope-fill"></i>
+                        <a href="mailto:mikaelsousa130@gmail.com">mikaelsousa130@gmail.com</a>
+                    </div><!--btn-social-->
+                </div><!--flex-->
+            </div><!--line-footer-->
+        </div><!--interface-->
+    </footer>
+</body>
+
+</html>
